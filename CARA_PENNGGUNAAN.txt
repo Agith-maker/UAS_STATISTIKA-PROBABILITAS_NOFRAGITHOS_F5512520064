@@ -1,0 +1,11 @@
+PETUNJUK MENJALANKAN PROYEK
+
+1. Buka terminal atau command prompt di dalam folder proyek ini.
+2. Pastikan Python 3.x sudah terpasang di sistem.
+3. Install semua library yang dibutuhkan dengan menjalankan perintah:
+   pip install -r requirements.txt
+4. Setelah instalasi selesai, jalankan Jupyter Notebook dengan perintah:
+   jupyter notebook
+5. Buka file `analysis.ipynb` di browser.
+6. Jalankan (Run) semua cell secara berurutan dari atas ke bawah.
+7. Output berupa metrik evaluasi dan gambar grafik (.png) akan otomatis tersimpan di folder yang sama.

@@ -1,0 +1,102 @@
+nama_cafe,rating,harga_termurah,jarak_ke_kampus_km,jumlah_ulasan
+Tomoro Coffee Diponegoro,4.8,15000,7.5,850
+Kafi Coffee Palu,4.6,18000,6.2,420
+Pasar Kopi 2,4.5,12000,5.0,310
+Tanaris Coffee,4.7,20000,8.1,1200
+Warkop Kemang,4.5,10000,8.5,950
+Sudut Kopi Tondo,4.6,15000,1.2,530
+11/12 Warkop,4.4,10000,7.0,620
+Warkop Aweng,4.3,8000,6.5,800
+Kedai Kopi Kulo Palu,4.6,15000,6.8,450
+Janji Jiwa Palu Grand Mall,4.8,18000,9.0,1100
+Warkop Radja,4.4,10000,5.5,340
+Kopi Kenangan Diponegoro,4.7,18000,7.2,920
+Warkop Bintang Tondo,4.2,8000,1.5,210
+Kopte Palu,4.5,12000,6.0,400
+Warkop 88,4.3,10000,4.5,310
+Ruang Kopi Palu,4.6,15000,7.8,510
+Warkop Sederhana Tondo,4.1,7000,0.8,150
+Teras Kopi,4.4,12000,5.2,280
+Kopi Dari Hati Palu,4.5,15000,8.0,460
+Warkop Mahasiswa,4.0,6000,1.0,420
+Bilik Kopi,4.6,18000,6.5,390
+Warkop Sami,4.3,9000,5.8,270
+Titik Kumpul Tondo,4.5,10000,1.8,610
+Kopi Lain Hati,4.4,15000,7.1,380
+Warkop Nusantara,4.2,8000,4.0,220
+Zona Kopi,4.5,14000,6.3,340
+Warkop Dg Sija,4.4,10000,8.2,550
+Kopi Anaking,4.6,16000,7.0,410
+Warkop Kampus,4.1,7000,0.5,890
+Kedai Kopi Mantikulore,4.3,12000,4.2,190
+Warkop Hidayah,4.2,8000,5.5,260
+Kopi Sudi Mampir,4.4,10000,3.5,310
+Warkop Rejeki,4.1,7000,6.1,180
+Kedai Kopi Talise,4.5,15000,5.8,470
+Warkop Kawan Lama,4.6,12000,7.5,620
+Kopi Pagi Palu,4.4,14000,6.9,330
+Warkop Sahabat,4.2,9000,4.8,240
+Kedai Kopi Literasi,4.7,16000,2.5,710
+Warkop Barokah,4.3,8000,5.0,290
+Kopi Senja Tondo,4.5,15000,1.4,540
+Warkop 99,4.1,10000,7.8,210
+Kedai Kopi Inspirasi,4.6,14000,6.2,480
+Warkop Pojok,4.2,8000,3.2,170
+Kopi Malam Palu,4.5,15000,8.5,590
+Warkop Berkah,4.3,9000,5.1,260
+Kedai Kopi Klasik,4.4,12000,4.5,320
+Warkop Untad,4.0,6000,0.3,950
+Kopi Bahagia,4.6,16000,7.4,430
+Warkop Saudara,4.2,8000,6.6,230
+Kedai Kopi Modern,4.5,18000,8.0,510
+Warkop Rame,4.4,10000,5.3,380
+Kopi Santai,4.3,12000,4.0,270
+Warkop Mutiara,4.5,14000,9.1,620
+Kedai Kopi Ceria,4.2,10000,3.8,190
+Warkop Mapan,4.4,12000,6.7,350
+Kopi Nikmat,4.6,15000,7.2,460
+Warkop Sejahtera,4.1,8000,5.4,220
+Kedai Kopi Damai,4.5,16000,8.3,540
+Warkop Harmoni,4.3,10000,4.6,280
+Kopi Asik Tondo,4.7,15000,1.1,820
+Warkop Sentosa,4.2,9000,6.0,240
+Kedai Kopi Indah,4.4,14000,7.6,370
+Warkop Maju,4.5,12000,5.9,410
+Kopi Mantap,4.3,10000,4.1,260
+Warkop Laris,4.6,15000,8.8,650
+Kedai Kopi Segar,4.2,12000,3.4,180
+Warkop Jaya,4.4,10000,5.7,310
+Kopi Enak Palu,4.5,16000,7.9,490
+Warkop Sukses,4.1,8000,6.4,210
+Kedai Kopi Nyaman,4.6,14000,8.2,570
+Warkop Tenang,4.3,10000,4.9,290
+Kopi Sedap,4.4,12000,5.6,340
+Warkop Ramah,4.5,15000,7.3,450
+Kedai Kopi Hangat,4.2,10000,3.7,200
+Warkop Ria,4.6,14000,8.6,610
+Kopi Manis,4.3,12000,4.4,250
+Warkop Gembira,4.4,10000,6.2,330
+Kedai Kopi Senyum,4.5,16000,7.7,520
+Warkop Cita,4.1,8000,5.2,190
+Kopi Rasa,4.6,15000,8.4,580
+Warkop Karya,4.2,10000,4.7,220
+Kedai Kopi Bintang,4.4,14000,6.8,360
+Warkop Pelita,4.5,12000,7.5,470
+Kopi Cahaya,4.3,10000,5.5,280
+Warkop Gemilang,4.6,16000,8.9,640
+Kedai Kopi Terang,4.2,12000,4.2,210
+Warkop Mulia,4.4,10000,6.5,320
+Kopi Agung,4.5,15000,8.1,530
+Warkop Prima,4.1,8000,5.9,180
+Kedai Kopi Utama,4.6,14000,7.4,490
+Warkop Pilihan,4.3,10000,4.8,260
+Kopi Idaman,4.4,12000,6.1,350
+Warkop Favorit,4.7,15000,2.2,750
+Kedai Kopi Andalan,4.2,10000,3.9,230
+Warkop Juara,4.5,14000,8.7,620
+Kopi Terbaik,4.6,16000,7.8,560
+Warkop Megah,4.1,8000,5.0,200
+Kedai Kopi Mewah,4.4,18000,9.2,480
+Warkop Elite,4.5,15000,8.3,510
+Kopi Premium,4.8,25000,8.5,890
+Warkop Sultan,4.7,20000,9.5,720
