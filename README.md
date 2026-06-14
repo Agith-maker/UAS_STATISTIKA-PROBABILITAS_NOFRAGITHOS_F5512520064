@@ -30,4 +30,4 @@ Karena ini adalah kasus regresi, evaluasi kinerja model menggunakan:
 - `analysis.ipynb`: Kode utama pemodelan dan analisis.
 - `dataset_cafe_palu.csv`: Data mentah yang digunakan.
 - Grafiks `*.png`: Visualisasi hasil EDA dan evaluasi model (7 grafik).
-- Laporan akhir dalam format dokumen.
+
